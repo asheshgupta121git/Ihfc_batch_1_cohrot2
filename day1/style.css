@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+ol{
+    background-color:blueviolet;
+}
+
+.h1{
+    background-color: orange;
+}
+
+#h2{
+    background-color:brown;
+}

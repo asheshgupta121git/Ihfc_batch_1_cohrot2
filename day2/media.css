@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+div{
+    height: 170px;
+    width: 170px;
+    background-color: purple;
+    border: 2px solid orange;
+}
+
+@media (max-width:300px) {
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    div{
+        background-color: orange;
+    }
+}

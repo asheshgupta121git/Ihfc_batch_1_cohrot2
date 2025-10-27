@@ -1,0 +1,59 @@
+<></>   --> tags eg. <html> </html>
+<> open tag  eg.  <html>
+</> close tag   eg. </html>
+
+<>... some data </>  --> [open tag + data + close tag]  => element
+<html lang="en"> --> (lang="en") this is attribute these are some additional informtion that tells more about tags.
+
+
+
+
+
+
+<!DOCTYPE html>  --> defines the version of html (html 5)
+<html lang="en"> --> html open tag
+<head>
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+
+
+headings in html 
+we have 6 types of heading
+
+
+    <h1>heading 1</h1>  --> most important heading
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+    <h4>heading 4</h4>
+    <h5>heading 5</h5>
+    <h6>heading 6</h6> --> least important heading
+
+to have paragraph in html page we ahve p tag
+    <p></p>
+
+to have image in html we ahve img tag
+    <img src="" alt="">
+
+to have linkes in html we have anchor tag or a tag
+    <a href=""></a>
+
+when we have to move text to new line or we have ot break line we ahve br tag (brak line tag )
+
+
+to have a Horizontal rule we have hr tag.
+
+  <hr>
+
+to have list item on our page we have orderd list and unordered list. 
+for ordered <ol></ol>
+
+for unordered <ul></u>
+
+for list item <li></li>
+
+

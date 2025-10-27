@@ -1,0 +1,50 @@
+/* tag name */
+h1{
+    color: blueviolet;
+    font-size:30px;
+    background-color: aquamarine;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#head2{
+    color:red;
+    background-color: burlywood;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.head3{
+    color: palevioletred;
+    font-size: 40px;
+    font-family:'Courier New', Courier, monospace;
+    background-color: blueviolet;
+
+}
+
+div{
+    font-size: 20px;
+    color: palevioletred;
+    background-color: lightblue;
+    display: inline;
+}
+
+#div2{
+    background-color: lightgreen;
+}
+
+
+#inline1{
+    background-color: lightblue;
+    color: red;
+    font-size: 20px;
+    display: block;
+}
+
+#inline2{
+    background-color: lightgreen;
+    color: purple;
+    font-size: 20px;
+    display: block;
+    font-family: 'Courier New', Courier, monospace;
+}
+

@@ -1,0 +1,22 @@
+#box{
+    height: 200px;
+    width: 200px;
+    border: 3px solid red;
+    color: purple;
+    font-size: 17px;
+    /* top right bottom left */
+    padding: 10px 10px 10px 10px;
+
+    /* padding-top: ;
+    padding-bottom: ;
+    padding-right: ;
+    padding-left: ; */
+
+    margin-bottom: 30px;
+    margin-top: 30px;
+    margin-left: 50px;
+
+    /* margin:30px 0px 30px 50px ; */
+
+
+}

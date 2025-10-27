@@ -1,0 +1,32 @@
+#box{
+    height: 500px;
+    width: 400px;
+    background-color: orange;
+    border: 2px solid red;
+    display: grid;
+    /* grid-template-rows: 100px 100px 100px 100px 100px; */
+    grid-template-rows:repeat(5,100px);
+    grid-template-columns: 100px 100px 100px 100px;
+}
+
+.inbox{
+    height: 80px;
+    width: 80px;
+    background-color: green;
+    border: 2px solid #fff;
+}
+
+#box3{
+    background-color: pink;
+    grid-row: 4/5;
+    grid-column: 4/5;
+}
+
+#box1{
+    background-color: blue;
+    grid-row: 4/5;
+    grid-column: 3/4;
+    margin: 10px;
+}
+
+
