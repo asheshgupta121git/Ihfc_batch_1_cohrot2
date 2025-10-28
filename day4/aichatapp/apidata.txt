@@ -1,0 +1,35 @@
+{
+    "id": "gen-1761546158-U5cHm8aktHTLBZN2khPN",
+    "provider": "Chutes",
+    "model": "tngtech/deepseek-r1t2-chimera:free",
+    "object": "chat.completion",
+    "created": 1761546159,
+    "choices": [
+        {
+            "logprobs": null,
+            "finish_reason": "stop",
+            "native_finish_reason": "stop",
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "\n\nHello! How can I assist you today? 😊",
+                "refusal": null,
+                "reasoning": "\nOkay, the user just said \"hello.\" Simple greeting, probably looking to start a conversation. Let me respond warmly to keep it friendly. Short and open-ended so they can lead the interaction where they want. Maybe they need help with something specific or just testing how I respond. Should add an emoji to make it feel more human. Yeah, that'll work. \"Hello! How can I assist you today?\" with a smiley face. Straightforward and inviting.\n",
+                "reasoning_details": [
+                    {
+                        "type": "reasoning.text",
+                        "text": "\nOkay, the user just said \"hello.\" Simple greeting, probably looking to start a conversation. Let me respond warmly to keep it friendly. Short and open-ended so they can lead the interaction where they want. Maybe they need help with something specific or just testing how I respond. Should add an emoji to make it feel more human. Yeah, that'll work. \"Hello! How can I assist you today?\" with a smiley face. Straightforward and inviting.\n",
+                        "format": "unknown",
+                        "index": 0
+                    }
+                ]
+            }
+        }
+    ],
+    "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 111,
+        "total_tokens": 115,
+        "prompt_tokens_details": null
+    }
+}
